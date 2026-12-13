@@ -20,6 +20,19 @@ The firmware version baked into each file is the same one easyskymesh.com's buil
 (`PowerSaving18.1030` for a last commit on 30 October), so a board reports the same version whichever
 site built it. Each release includes upstream's license as `LICENSE-MeshCore.txt`.
 
+## Catalog
+
+`catalog.json` is the provider catalog the Device Configurator reads. `.github/workflows/catalog.yml`
+rebuilds it from the three newest releases after every build, and whenever `boards.json` or the
+generator changes:
+
+- `boards.json` maps each board to the official MeshCore device name, exactly as
+  <https://flasher.meshcore.io/config.json> spells it, so its firmware appears on that device. The
+  run fails if a name there is not in the official catalog.
+- A board with no entry becomes its own device under its real manufacturer and is listed in the
+  run's summary for review. The run fails if no manufacturer matches its name.
+- `scripts/gen-catalog.test.mjs` tests the parser and these rules: `node --test scripts/gen-catalog.test.mjs`.
+
 ## Targets
 
 `targets.txt` lists the PlatformIO envs to build, one per line. It started from the 138 targets
