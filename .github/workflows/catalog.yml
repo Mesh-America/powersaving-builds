@@ -39,7 +39,9 @@ jobs:
       - name: Generate
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/gen-catalog.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -euo pipefail
+          node scripts/gen-catalog.mjs | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Commit if changed
         run: |

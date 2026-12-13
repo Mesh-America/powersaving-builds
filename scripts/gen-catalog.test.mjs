@@ -63,6 +63,17 @@ test('folds boards onto official names with official makers, and merges releases
   assert.deepEqual(Object.keys(catalog.maker), ['heltec'])
 })
 
+test('a non-official board takes its _names display name and real maker', () => {
+  const { catalog, newTiles } = buildCatalog({
+    official,
+    aliases: { _names: { MKE_s3: 'MKE S3' } },
+    releases: [rel('a', ['MKE_s3_repeater-PowerSaving18.1213-upgrade.bin'])],
+  })
+  assert.deepEqual(newTiles, ['MKE S3'])
+  assert.equal(catalog.device[0].maker, 'mke')
+  assert.deepEqual(catalog.maker, { mke: { name: 'MKE' } })
+})
+
 test('two boards on one tile become one device, labelled by board', () => {
   const { catalog } = buildCatalog({
     official,

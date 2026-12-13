@@ -1,5 +1,5 @@
 {
-  "_README": "Maps a board (the PlatformIO env name before its role) to the official MeshCore device name, exactly as https://flasher.meshcore.io/config.json spells it, so its firmware folds into that tile. A string folds into one device; an array into several. Boards in _skip are not published. A board with no entry becomes its own tile under its real manufacturer and is listed in the run's output. gen-catalog.mjs fails if a name here is not in the official catalog.",
+  "_README": "Maps a board (the PlatformIO env name before its role) to the official MeshCore device name, exactly as https://flasher.meshcore.io/config.json spells it, so its firmware folds into that tile. A string folds into one device; an array into several. Boards in _skip are not published. _names gives the display name of a board that is not an official device, matching the name other providers use. A board with no entry becomes its own tile under its real manufacturer and is listed in the run's output. gen-catalog.mjs fails if a name here is not in the official catalog.",
   "_skip": [
     "Heltec_ct62",
     "Xiao_C6"
@@ -46,5 +46,17 @@
   "ikoka_nano_nrf_22dbm": "Ikoka Nano",
   "ikoka_nano_nrf_30dbm": "Ikoka Nano",
   "ikoka_nano_nrf_33dbm": "Ikoka Nano",
-  "t1000e": "Seeed Studio SenseCAP T1000-E"
+  "t1000e": "Seeed Studio SenseCAP T1000-E",
+  "Mesh_pocket": "Heltec MeshPocket",
+  "MeshTracker_X1": "Seeed Studio SenseCAP MeshTracker X1",
+  "_names": {
+    "MKE_s3": "MKE S3",
+    "meshnology_w12": "Meshnology W12",
+    "Xiao_S3": "Seeed Studio Xiao S3"
+  },
+  "LilyGo_TDeck": "LilyGo T-Deck",
+  "ThinkNode_M2": "Elecrow ThinkNode M2",
+  "ThinkNode_M6": "Elecrow ThinkNode M6",
+  "heltec_v4_r8": "Heltec v4 R8",
+  "Heltec_t1": "Heltec Mesh Node T1"
 }

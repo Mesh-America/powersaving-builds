@@ -42,9 +42,16 @@ const MAKER_BY_PREFIX = [
   ['thinknode', 'elecrow'],
   ['gat562', 'gat-iot'],
   ['ikoka', 'ikoka'],
+  ['mke', 'mke'],
+  ['meshnology', 'meshnology'],
 ]
 // Names for makers the official catalog does not define.
-const EXTRA_MAKERS = { 'gat-iot': { name: 'GAT-IoT' }, ikoka: { name: 'Ikoka' } }
+const EXTRA_MAKERS = {
+  'gat-iot': { name: 'GAT-IoT' },
+  ikoka: { name: 'Ikoka' },
+  mke: { name: 'MKE' },
+  meshnology: { name: 'Meshnology' },
+}
 
 /** One release file name -> { board, role, variant, version, mcu, fileType, title }, or null. */
 export function parseAsset(name) {
@@ -100,6 +107,7 @@ export function buildCatalog({ releases, aliases, official }) {
   const badAliases = []
   for (const [board, v] of Object.entries(aliases)) {
     if (board.startsWith('_')) continue
+    if (board in (aliases._names || {})) badAliases.push(`${board} is in both boards.json and _names`)
     for (const n of Array.isArray(v) ? v : [v]) if (!officialByName.has(n)) badAliases.push(`${board} -> "${n}"`)
   }
   if (badAliases.length)
@@ -137,9 +145,13 @@ export function buildCatalog({ releases, aliases, official }) {
   }
   if (!boards.size) throw new Error('no release file could be parsed; refusing to write an empty catalog')
 
+  // An official alias first; then `_names`, the display name of a board that is not an official device
+  // (the name other providers already use, so the tiles merge); else the board name itself.
+  const names = aliases._names || {}
   const targetNames = (board) => {
     const a = aliases[board]
-    return a === undefined ? [board.replace(/_/g, ' ')] : Array.isArray(a) ? a : [a]
+    if (a !== undefined) return Array.isArray(a) ? a : [a]
+    return [names[board] || board.replace(/_/g, ' ')]
   }
   // One device per tile name; boards that share a tile get their board name as the subtitle.
   const groups = new Map()
