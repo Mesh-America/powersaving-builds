@@ -2,6 +2,7 @@
   "_generated": {
     "source": "Mesh-America/powersaving-builds",
     "releases": [
+      "PowerSaving19-20261217-aed28b9",
       "PowerSaving18-20261213-ec78b0b"
     ]
   },
@@ -50,6 +51,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "GAT562_30S_Mesh_Kit_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/GAT562_30S_Mesh_Kit_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "GAT562_30S_Mesh_Kit_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/GAT562_30S_Mesh_Kit_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -72,6 +90,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "GAT562_30S_Mesh_Kit_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/GAT562_30S_Mesh_Kit_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "GAT562_30S_Mesh_Kit_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/GAT562_30S_Mesh_Kit_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -101,6 +136,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "GAT562_Mesh_Tracker_Pro_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/GAT562_Mesh_Tracker_Pro_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "GAT562_Mesh_Tracker_Pro_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/GAT562_Mesh_Tracker_Pro_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -130,6 +182,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_E290_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_E290_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_E290_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_E290_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -159,6 +228,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_WSL3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_WSL3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_WSL3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_WSL3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -181,6 +267,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_WSL3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_WSL3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_WSL3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_WSL3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -203,6 +306,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_WSL3_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_WSL3_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_WSL3_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_WSL3_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -232,6 +352,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_Wireless_Paper_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Paper_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_Wireless_Paper_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Paper_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -254,6 +391,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_Wireless_Paper_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Paper_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_Wireless_Paper_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Paper_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -276,6 +430,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_Wireless_Paper_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Paper_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_Wireless_Paper_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Paper_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -305,6 +476,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_Wireless_Tracker_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Tracker_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_Wireless_Tracker_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Tracker_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -327,6 +515,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_Wireless_Tracker_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Tracker_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_Wireless_Tracker_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_Wireless_Tracker_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -356,6 +561,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_mesh_solar_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_mesh_solar_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_mesh_solar_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_mesh_solar_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -385,6 +607,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t096_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t096_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -407,6 +646,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t096_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t096_companion_radio_usb-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_companion_radio_usb-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -429,6 +685,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t096_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t096_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -451,6 +724,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t096_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t096_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t096_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -480,6 +770,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -502,6 +809,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t1_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t1_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t1_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t1_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -531,6 +855,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t114_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t114_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -554,6 +895,23 @@
           "role": "companionBle",
           "subTitle": "[no display]",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t114_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t114_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -576,6 +934,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t114_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t114_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -599,6 +974,23 @@
           "role": "repeater",
           "subTitle": "[no display]",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t114_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t114_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -621,6 +1013,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t114_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t114_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -644,6 +1053,23 @@
           "role": "roomServer",
           "subTitle": "[no display]",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Heltec_t114_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Heltec_t114_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_t114_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -673,6 +1099,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_v2_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v2_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_v2_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v2_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -695,6 +1138,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_v2_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v2_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_v2_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v2_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -724,6 +1184,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_v3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_v3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -746,6 +1223,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_v3_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_v3_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -768,6 +1262,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_v3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_v3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -790,6 +1301,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Heltec_v3_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Heltec_v3_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Heltec_v3_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -819,6 +1347,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -841,6 +1386,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -870,6 +1432,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo-Lite_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo-Lite_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -892,6 +1471,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo-Lite_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo-Lite_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -921,6 +1517,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -943,6 +1556,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -972,6 +1602,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo_Card_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_Card_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo_Card_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_Card_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -994,6 +1641,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "LilyGo_T-Echo_Card_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_Card_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "LilyGo_T-Echo_Card_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T-Echo_Card_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1023,6 +1687,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_T3S3_sx1262_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T3S3_sx1262_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_T3S3_sx1262_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T3S3_sx1262_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1045,6 +1726,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_T3S3_sx1262_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T3S3_sx1262_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_T3S3_sx1262_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_T3S3_sx1262_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1074,6 +1772,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TBeam_1W_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TBeam_1W_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1096,6 +1811,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TBeam_1W_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TBeam_1W_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1118,6 +1850,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TBeam_1W_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TBeam_1W_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1140,6 +1889,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TBeam_1W_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TBeam_1W_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TBeam_1W_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1169,6 +1935,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TDeck_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TDeck_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TDeck_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TDeck_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1191,6 +1974,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TDeck_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TDeck_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TDeck_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TDeck_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1213,6 +2013,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TDeck_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TDeck_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TDeck_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TDeck_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1240,6 +2057,45 @@
       "type": "esp32",
       "firmware": [
         {
+          "role": "repeater",
+          "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TLora_V2_1_1_6_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TLora_V2_1_1_6_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TLora_V2_1_1_6_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/LilyGo_TLora_V2_1_1_6_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
+            "PowerSaving18.1213": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving18-20261213-ec78b0b/LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving18-20261213-ec78b0b/LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            }
+          }
+        },
+        {
           "role": "companionBle",
           "version": {
             "PowerSaving18.1213": {
@@ -1255,28 +2111,6 @@
                   "type": "flash-update",
                   "name": "LilyGo_TLora_V2_1_1_6_companion_radio_ble-PowerSaving18.1213-upgrade.bin",
                   "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving18-20261213-ec78b0b/LilyGo_TLora_V2_1_1_6_companion_radio_ble-PowerSaving18.1213-upgrade.bin",
-                  "title": "Update (keep settings)"
-                }
-              ]
-            }
-          }
-        },
-        {
-          "role": "repeater",
-          "version": {
-            "PowerSaving18.1213": {
-              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
-              "files": [
-                {
-                  "type": "flash-wipe",
-                  "name": "LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-freshInstall-merged.bin",
-                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving18-20261213-ec78b0b/LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-freshInstall-merged.bin",
-                  "title": "Full install (erase + flash)"
-                },
-                {
-                  "type": "flash-update",
-                  "name": "LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-upgrade.bin",
-                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving18-20261213-ec78b0b/LilyGo_TLora_V2_1_1_6_repeater-PowerSaving18.1213-upgrade.bin",
                   "title": "Update (keep settings)"
                 }
               ]
@@ -1388,6 +2222,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "MeshTracker_X1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "MeshTracker_X1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1410,6 +2261,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "MeshTracker_X1_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "MeshTracker_X1_companion_radio_usb-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_companion_radio_usb-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1432,6 +2300,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "MeshTracker_X1_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "MeshTracker_X1_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1454,6 +2339,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "MeshTracker_X1_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "MeshTracker_X1_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/MeshTracker_X1_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1483,6 +2385,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Mesh_pocket_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Mesh_pocket_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Mesh_pocket_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Mesh_pocket_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1505,6 +2424,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Mesh_pocket_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Mesh_pocket_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Mesh_pocket_companion_radio_usb-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Mesh_pocket_companion_radio_usb-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1534,6 +2470,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ProMicro_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ProMicro_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ProMicro_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ProMicro_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1556,6 +2509,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ProMicro_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ProMicro_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ProMicro_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ProMicro_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1585,6 +2555,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_3401_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_3401_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_3401_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_3401_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1607,6 +2594,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_3401_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_3401_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_3401_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_3401_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1629,6 +2633,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_3401_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_3401_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_3401_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_3401_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1658,6 +2679,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_4631_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_4631_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_4631_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_4631_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1680,6 +2718,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_4631_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_4631_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_4631_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_4631_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1702,6 +2757,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_4631_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_4631_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_4631_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_4631_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1731,6 +2803,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_WisMesh_Tag_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_WisMesh_Tag_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_WisMesh_Tag_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_WisMesh_Tag_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1753,6 +2842,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "RAK_WisMesh_Tag_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_WisMesh_Tag_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "RAK_WisMesh_Tag_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/RAK_WisMesh_Tag_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1782,6 +2888,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "SenseCap_Solar_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/SenseCap_Solar_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "SenseCap_Solar_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/SenseCap_Solar_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1804,6 +2927,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "SenseCap_Solar_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/SenseCap_Solar_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "SenseCap_Solar_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/SenseCap_Solar_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1833,6 +2973,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Station_G2_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Station_G2_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Station_G2_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Station_G2_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1862,6 +3019,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "T_Beam_S3_Supreme_SX1262_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/T_Beam_S3_Supreme_SX1262_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "T_Beam_S3_Supreme_SX1262_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/T_Beam_S3_Supreme_SX1262_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1884,6 +3058,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "T_Beam_S3_Supreme_SX1262_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/T_Beam_S3_Supreme_SX1262_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "T_Beam_S3_Supreme_SX1262_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/T_Beam_S3_Supreme_SX1262_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1913,6 +3104,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Tbeam_SX1262_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1262_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Tbeam_SX1262_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1262_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1935,6 +3143,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Tbeam_SX1262_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1262_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Tbeam_SX1262_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1262_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1964,6 +3189,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Tbeam_SX1276_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1276_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Tbeam_SX1276_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1276_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -1986,6 +3228,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Tbeam_SX1276_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1276_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Tbeam_SX1276_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Tbeam_SX1276_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2015,6 +3274,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ThinkNode_M1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ThinkNode_M1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2037,6 +3313,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ThinkNode_M1_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M1_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ThinkNode_M1_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M1_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2066,6 +3359,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "ThinkNode_M2_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M2_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "ThinkNode_M2_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M2_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2088,6 +3398,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "ThinkNode_M2_Repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M2_Repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "ThinkNode_M2_Repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M2_Repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2117,6 +3444,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ThinkNode_M3_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M3_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ThinkNode_M3_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M3_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2139,6 +3483,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ThinkNode_M3_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M3_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ThinkNode_M3_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M3_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2168,6 +3529,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "ThinkNode_M5_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M5_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "ThinkNode_M5_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M5_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2190,6 +3568,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "ThinkNode_M5_Repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M5_Repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "ThinkNode_M5_Repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M5_Repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2219,6 +3614,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ThinkNode_M6_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M6_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ThinkNode_M6_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M6_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2241,6 +3653,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ThinkNode_M6_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M6_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ThinkNode_M6_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ThinkNode_M6_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2270,6 +3699,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "WioTrackerL1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "WioTrackerL1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2292,6 +3738,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "WioTrackerL1_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "WioTrackerL1_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2314,6 +3777,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "WioTrackerL1_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "WioTrackerL1_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2343,6 +3823,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "WioTrackerL1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "WioTrackerL1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2365,6 +3862,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "WioTrackerL1_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "WioTrackerL1_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2387,6 +3901,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "WioTrackerL1_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "WioTrackerL1_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/WioTrackerL1_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2416,6 +3947,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_C3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_C3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_C3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_C3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2438,6 +3986,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_C3_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_C3_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_C3_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_C3_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2460,6 +4025,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_C3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_C3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_C3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_C3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2489,6 +4071,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2511,6 +4110,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2533,6 +4149,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2555,6 +4188,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2584,6 +4234,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_WIO_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_WIO_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_WIO_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_WIO_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2606,6 +4273,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_WIO_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_WIO_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_WIO_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_WIO_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2628,6 +4312,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "Xiao_S3_WIO_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_WIO_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "Xiao_S3_WIO_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_S3_WIO_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2657,6 +4358,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Xiao_nrf52_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Xiao_nrf52_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2679,6 +4397,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Xiao_nrf52_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_companion_radio_usb-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Xiao_nrf52_companion_radio_usb-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_companion_radio_usb-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2701,6 +4436,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Xiao_nrf52_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Xiao_nrf52_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2723,6 +4475,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "Xiao_nrf52_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "Xiao_nrf52_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/Xiao_nrf52_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2752,6 +4521,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_tracker_v2_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_tracker_v2_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2774,6 +4560,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_tracker_v2_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_tracker_v2_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2796,6 +4599,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_tracker_v2_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_tracker_v2_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2818,6 +4638,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_tracker_v2_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_tracker_v2_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_tracker_v2_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2847,6 +4684,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2869,6 +4723,23 @@
         {
           "role": "companionUsb",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_companion_radio_usb-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_companion_radio_usb-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2891,6 +4762,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2913,6 +4801,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2942,6 +4847,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_expansionkit_tft_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_expansionkit_tft_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_expansionkit_tft_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_expansionkit_tft_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2971,6 +4893,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_r8_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_r8_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_r8_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_r8_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -2993,6 +4932,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_r8_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_r8_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_r8_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_r8_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3015,6 +4971,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "heltec_v4_r8_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_r8_room_server-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "heltec_v4_r8_room_server-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/heltec_v4_r8_room_server-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3045,6 +5018,23 @@
           "role": "repeater",
           "subTitle": "ikoka nano nrf 22dbm",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ikoka_nano_nrf_22dbm_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ikoka_nano_nrf_22dbm_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ikoka_nano_nrf_22dbm_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ikoka_nano_nrf_22dbm_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3068,6 +5058,23 @@
           "role": "repeater",
           "subTitle": "ikoka nano nrf 30dbm",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ikoka_nano_nrf_30dbm_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ikoka_nano_nrf_30dbm_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ikoka_nano_nrf_30dbm_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ikoka_nano_nrf_30dbm_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3091,6 +5098,23 @@
           "role": "repeater",
           "subTitle": "ikoka nano nrf 33dbm",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "ikoka_nano_nrf_33dbm_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ikoka_nano_nrf_33dbm_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "ikoka_nano_nrf_33dbm_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/ikoka_nano_nrf_33dbm_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3120,6 +5144,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "meshnology_w12_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/meshnology_w12_companion_radio_ble-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "meshnology_w12_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/meshnology_w12_companion_radio_ble-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3142,6 +5183,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "flash-wipe",
+                  "name": "meshnology_w12_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/meshnology_w12_repeater-PowerSaving19.1217-freshInstall-merged.bin",
+                  "title": "Full install (erase + flash)"
+                },
+                {
+                  "type": "flash-update",
+                  "name": "meshnology_w12_repeater-PowerSaving19.1217-upgrade.bin",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/meshnology_w12_repeater-PowerSaving19.1217-upgrade.bin",
+                  "title": "Update (keep settings)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3171,6 +5229,23 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "t1000e_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/t1000e_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "t1000e_companion_radio_ble-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/t1000e_companion_radio_ble-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3193,6 +5268,23 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "t1000e_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/t1000e_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "t1000e_repeater-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/t1000e_repeater-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3215,6 +5307,23 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "t1000e_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/t1000e_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                },
+                {
+                  "type": "flash",
+                  "name": "t1000e_room_server-PowerSaving19.1217.zip",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/t1000e_room_server-PowerSaving19.1217.zip",
+                  "title": "Install / update (DFU)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3244,6 +5353,17 @@
         {
           "role": "companionBle",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "wio_wm1110_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/wio_wm1110_companion_radio_ble-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3266,6 +5386,17 @@
         {
           "role": "repeater",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "wio_wm1110_repeater-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/wio_wm1110_repeater-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
@@ -3288,6 +5419,17 @@
         {
           "role": "roomServer",
           "version": {
+            "PowerSaving19.1217": {
+              "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving19-20261217-aed28b9",
+              "files": [
+                {
+                  "type": "download",
+                  "name": "wio_wm1110_room_server-PowerSaving19.1217.uf2",
+                  "url": "https://github.com/Mesh-America/powersaving-builds/releases/download/PowerSaving19-20261217-aed28b9/wio_wm1110_room_server-PowerSaving19.1217.uf2",
+                  "title": "UF2 (manual drag-and-drop)"
+                }
+              ]
+            },
             "PowerSaving18.1213": {
               "notes": "https://github.com/Mesh-America/powersaving-builds/releases/tag/PowerSaving18-20261213-ec78b0b",
               "files": [
